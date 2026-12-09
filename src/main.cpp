@@ -3,8 +3,8 @@
 constexpr int TMP36_PIN = 4;                                              // GPIO4
 
 float tmp36_voltage_to_celsius(float v) {
-   return (v - 500) / 10;                                            // 0.5 to remove sensor offest 
-  }                                                                       // 10mV per degree, so if the input is in voltage
+   return (v - 500) / 10;                                                 // 0.5 to remove sensor offest, 10mv per degree celsius
+  }
 
 void setup() {
     Serial.begin(115200);
